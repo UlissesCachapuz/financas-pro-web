@@ -1,0 +1,140 @@
+
+/* Container Principal - Centraliza a página */
+.dashboard-wrapper {
+    max-width: 1200px; /* Aumentamos um pouco a largura */
+    margin: 40px auto; /* Centraliza horizontalmente e dá espaço no topo */
+    padding: 0 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    min-height: 100vh;
+}
+
+/* Header */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #e9ecef;
+}
+
+.main-header h1 {
+    color: #333;
+    margin: 0;
+}
+
+/* Cards de Resumo */
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.summary-card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    transition: transform 0.2s;
+}
+
+.summary-card:hover {
+    transform: translateY(-5px);
+}
+
+.summary-card span {
+    display: block;
+    color: #6c757d;
+    font-weight: 600;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+}
+
+.summary-card strong {
+    font-size: 2rem;
+    display: block;
+}
+
+/* Cores dos Cards */
+.income strong { color: #28a745; }
+.outcome strong { color: #dc3545; }
+.total { background: #007bff; }
+.total span, .total strong { color: #ffffff; }
+
+/* Tabela e Container */
+.table-container {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    padding: 20px;
+}
+
+.finance-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.finance-table th {
+    background-color: #f1f3f5;
+    padding: 15px;
+    text-align: left;
+    color: #495057;
+    font-weight: 600;
+}
+
+.finance-table td {
+    padding: 15px;
+    border-bottom: 1px solid #dee2e6;
+    vertical-align: middle;
+}
+
+/* Cores das linhas de valor */
+.value-in { 
+    color: #28a745 !important; 
+    font-weight: bold; 
+}
+
+.value-out { 
+    color: #dc3545 !important; 
+    font-weight: bold; 
+}
+
+/* Botões */
+.btn-add {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.header-actions {
+    display: flex;
+    gap: 15px; /* Espaço entre os botões */
+    align-items: center;
+}
+
+.btn-logout {
+    background: transparent;
+    color: #666;
+    border: 1px solid #ccc;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-logout:hover {
+    background: #f8d7da; /* Fundo avermelhado leve */
+    color: #721c24;      /* Texto vermelho escuro */
+    border-color: #f5c6cb;
+}
+
+.btn-edit { background: #ffc107; border: none; padding: 8px 12px; border-radius: 6px; cursor: pointer; margin-right: 8px; }
+.btn-del { background: #dc3545; border: none; padding: 8px 12px; border-radius: 6px; color: white; cursor: pointer; }
